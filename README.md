@@ -1,4 +1,4 @@
-# Rae McElroy
+# 🎈Rae McElroy
 ##  WindBorne Federal Compliance Lead Submission
 
 Hello WindBorne Team,
@@ -25,6 +25,6 @@ Aside from the vintage sewing machine that belonged to my grandmother, which now
 
 ---
 
-Thank you for your time and consideration.
+🎈Thank you for your time and consideration.
 
 — Rae McElroy
